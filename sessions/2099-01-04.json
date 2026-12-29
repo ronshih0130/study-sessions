@@ -15,6 +15,13 @@
         "paragraphs": [
           "This is sample text that shows how the article looks. A grid is built to meet the busiest hour of the year, and a very large new customer can move that hour.",
           "When that happens, someone has to pay for more lines and more power plants."
+        ],
+        "figures": [
+          {
+            "src": "assets/2099-01-04/placeholder.svg",
+            "alt": "Test placeholder",
+            "caption": "Placeholder picture."
+          }
         ]
       },
       {
