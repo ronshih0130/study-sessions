@@ -193,12 +193,21 @@ function reading(r) {
     url ? el('span', { class: 'print-url' }, url) : null);
 }
 
+// Only the repo's own SVG files are shown.
+function figure(f) {
+  if (!/^assets\/\d{4}-\d{2}-\d{2}\/[a-z0-9-]+\.svg$/.test(f.src)) return null;
+  return el('figure', null, el('img', { src: f.src, alt: f.alt }), el('figcaption', null, f.caption));
+}
+
 function explainer(e) {
   return el('section', { class: 'explainer' },
     el('p', { class: 'eyebrow' }, 'Start here: our short read'),
     el('h2', null, e.title),
     el('p', { class: 'meta' }, `${e.minutes} min read`),
-    e.sections.map((part) => [el('h3', null, part.heading), part.paragraphs.map((p) => el('p', null, p))]).flat(2),
+    e.sections.map((part) => {
+      const [first, ...others] = part.paragraphs.map((p) => el('p', null, p));
+      return [el('h3', null, part.heading), first, ...(part.figures || []).map(figure), ...others];
+    }).flat(),
     el('h3', null, 'Sources'),
     el('ul', { class: 'sources' }, e.sources.map((source) => {
       const url = httpsUrl(source.url);

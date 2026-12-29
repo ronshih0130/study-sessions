@@ -84,13 +84,36 @@ def _objects(value, where, keys, errors):
             yield f"{where}[{i}]", item
 
 
-def _explainer(value, errors):
+def _figures(value, where, date, root, errors):
+    for at, figure in _objects(value, where, ("src", "alt", "caption"), errors):
+        _text(figure["alt"], f"{at}.alt", errors)
+        _text(figure["caption"], f"{at}.caption", errors)
+        src = figure["src"]
+        if not (isinstance(src, str) and re.fullmatch(rf"assets/{re.escape(str(date))}/[a-z0-9-]+\.svg", src)):
+            errors.append(f"{at}.src: must look like assets/{date}/name.svg (a-z, 0-9, hyphens)")
+        elif root and (not (root / src).is_file() or (root / src).is_symlink()):
+            errors.append(f"{at}.src: file {src} does not exist in the repo")
+
+
+def figure_paths(session):
+    sections = session.get("explainer", {}).get("sections", [])
+    return sorted({figure["src"] for part in sections for figure in part.get("figures", [])})
+
+
+def _explainer(value, date, root, errors):
     if not _object(value, "explainer", ("title", "minutes", "sections", "sources"), errors):
         return
     _text(value["title"], "explainer.title", errors)
     if _minutes(value["minutes"], "explainer.minutes", errors) > 10:
         errors.append("explainer.minutes: must be 1 to 10")
-    for where, part in _objects(value["sections"], "explainer.sections", ("heading", "paragraphs"), errors):
+    sections = value["sections"]
+    if isinstance(sections, list):
+        for i, part in enumerate(sections):
+            if isinstance(part, dict) and "figures" in part:  # optional
+                _figures(part["figures"], f"explainer.sections[{i}].figures", date, root, errors)
+        sections = [{k: v for k, v in part.items() if k != "figures"} if isinstance(part, dict) else part
+                    for part in sections]
+    for where, part in _objects(sections, "explainer.sections", ("heading", "paragraphs"), errors):
         _text(part["heading"], f"{where}.heading", errors)
         for i, paragraph in enumerate(_list(part["paragraphs"], f"{where}.paragraphs", errors)):
             _text(paragraph, f"{where}.paragraphs[{i}]", errors)
@@ -99,7 +122,7 @@ def _explainer(value, errors):
         _https(source["url"], f"{where}.url", errors)
 
 
-def validate(data, published=()):
+def validate(data, published=(), root=None):
     """Return a list of problems. `published` is the list of already published sessions."""
     errors = []
     fields = ("date", "day", "duration_min", "area", "title", "hook", "key_question",
@@ -109,7 +132,7 @@ def validate(data, published=()):
         return ["session: must be a JSON object"]
     data = {k: v for k, v in data.items() if k != "issue"}  # the script owns this field
     if "explainer" in data:  # optional
-        _explainer(data.pop("explainer"), errors)
+        _explainer(data.pop("explainer"), data.get("date"), root, errors)
     if not _object(data, "session", fields, errors):
         return errors
 
@@ -302,7 +325,9 @@ def wait_until_live(base, root, date):
     while True:
         try:
             fetch_live(base + "session.html")
-            if all(json.loads(fetch_live(base + path)) == data for path, data in wanted.items()):
+            figures = figure_paths(wanted[f"sessions/{date}.json"])
+            if (all(json.loads(fetch_live(base + path)) == data for path, data in wanted.items())
+                    and all(fetch_live(base + path) == (root / path).read_bytes().decode("utf-8") for path in figures)):
                 return
             problem = "still serving the old content"
         except (OSError, ValueError) as err:
@@ -319,7 +344,7 @@ def wait_until_live(base, root, date):
 def publish(source, root=ROOT, dry_run=False):
     session = read_json(source)
     if dry_run:
-        errors = validate(session, published_sessions(root))
+        errors = validate(session, published_sessions(root), root)
         if errors:
             raise PublishError("invalid session:\n  " + "\n  ".join(errors))
         return None
@@ -332,7 +357,7 @@ def publish(source, root=ROOT, dry_run=False):
     with open(lock_path, "w") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
         sync(root)
-        errors = validate(session, published_sessions(root))
+        errors = validate(session, published_sessions(root), root)
         if errors:
             raise PublishError("invalid session:\n  " + "\n  ".join(errors))
 
@@ -347,7 +372,7 @@ def publish(source, root=ROOT, dry_run=False):
         target.write_text(dump_json(session), encoding="utf-8")
         write_index(root)
 
-        paths = [f"sessions/{date}.json", "sessions/index.json"]
+        paths = [f"sessions/{date}.json", "sessions/index.json"] + figure_paths(session)
         run(["git", "add", "--"] + paths, root)
         if run(["git", "status", "--porcelain", "--"] + paths, root):
             run(["git", "commit", "--quiet", "-m", f"{COMMIT_PREFIX}{date} (#{session['issue']})",

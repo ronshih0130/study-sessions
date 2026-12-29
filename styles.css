@@ -62,6 +62,9 @@ ul, ol { padding-left: 1.25rem; }
 .explainer { font-size: 1.125rem; line-height: 1.7; max-width: 36rem; }
 .explainer h3 { margin-top: 1.25rem; }
 .explainer .sources { font-size: .95rem; }
+figure { margin: 1.25rem 0; }
+figure img { display: block; width: 100%; height: auto; border-radius: .5rem; }
+figcaption { color: var(--muted); font-size: .9rem; line-height: 1.5; margin-top: .4rem; }
 .title { font-weight: 600; }
 .readings li { border-top: 1px solid var(--line); padding: .75rem 0; }
 .paywall { margin-left: .5rem; border: 1px solid var(--missed); color: var(--missed); border-radius: .25rem; padding: 0 .35rem; font-size: .75rem; font-weight: 700; }
@@ -76,5 +79,6 @@ dd { margin: 0 0 .75rem; }
   header, .skip, .button, .done-box, .notice { display: none !important; }
   .print-url { display: block; font-size: 9pt; }
   h2, h3 { break-after: avoid; }
-  li, dt { break-inside: avoid; }
+  li, dt, figure { break-inside: avoid; }
+  figure img { max-height: 20cm; }
 }

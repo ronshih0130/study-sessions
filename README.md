@@ -23,6 +23,7 @@ The script validates the file, opens the session's issue, writes `sessions/<date
 
 - All fields present and no unknown ones (`issue` is filled in by the script). Only `explainer` is optional.
 - `explainer`, our own short article: `title`, `minutes` (1 to 10, not part of the reading limit), `sections` (`heading`, `paragraphs`) and `sources` (`title`, `https` `url`). The page shows it first and labels the readings "Go deeper (optional)".
+- A section may have `figures`, shown after its first paragraph: `[{"src": "assets/<date>/name.svg", "alt": "...", "caption": "..."}]`. Put the SVG files at those paths in your clone before publishing; the script commits them with the session. Names use `a-z`, `0-9` and hyphens. Give each SVG its own light background so it reads in dark mode.
 - `day` is `Mon`, `Tue`, `Wed`, `Thu`, `Fri`, `Sat` or `Sun` and matches `date`.
 - Agenda minutes add up to `duration_min`.
 - 2 or 3 readings, 20 minutes at most in total, `https` links only.

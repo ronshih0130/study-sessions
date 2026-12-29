@@ -90,6 +90,21 @@ class ValidationTests(unittest.TestCase):
         bad("https URL", sources=[{"title": "t", "url": "http://example.org"}])
         self.assertError(sample(explainer="text"), "explainer: must be an object")
 
+    def test_figures(self):
+        def with_figure(**changes):
+            data = sample()
+            figure = dict({"src": "assets/2099-01-04/a-1.svg", "alt": "a", "caption": "c"}, **changes)
+            data["explainer"]["sections"][0]["figures"] = [figure]
+            return data
+        self.assertEqual(ps.validate(with_figure()), [])
+        for src in ("assets/2099-01-05/a.svg", "assets/2099-01-04/A.svg", "assets/2099-01-04/a.png",
+                    "assets/2099-01-04/../a.svg", "https://example.org/a.svg", "assets/2099-01-04/a.svg\n"):
+            self.assertError(with_figure(src=src), "must look like")
+        self.assertError(with_figure(alt=""), "alt")
+        self.assertError(with_figure(caption=" "), "caption")
+        with tempfile.TemporaryDirectory() as tmp:
+            self.assertTrue(any("does not exist" in e for e in ps.validate(with_figure(), root=Path(tmp))))
+
     def test_area(self):
         self.assertError(sample(area="sport"), "must be one of")
 
@@ -204,6 +219,19 @@ class PublishTests(unittest.TestCase):
         self.assertIn("New @\u200bsomeone title", self.github.issues[1]["title"])
         live = json.loads(self.git(self.origin, "show", "main:sessions/2099-01-04.json"))
         self.assertEqual((live["title"], live["issue"], self.commits()), ("New @someone title", 1, 3))
+
+    def test_figures_are_committed_with_the_session(self):
+        data = sample()
+        data["explainer"]["sections"][0]["figures"] = [
+            {"src": "assets/2099-01-04/a.svg", "alt": "a", "caption": "c"}]
+        self.source.write_text(json.dumps(data))
+        asset = self.root / "assets" / "2099-01-04" / "a.svg"
+        asset.parent.mkdir(parents=True)
+        for drawing in ("<svg/>", "<svg><g/></svg>"):  # first publish, then a changed picture
+            asset.write_text(drawing)
+            self.publish()
+            self.assertEqual(self.git(self.origin, "show", "main:assets/2099-01-04/a.svg"), drawing)
+        self.assertEqual(self.github.creates, 1)
 
     def test_dry_run_touches_nothing(self):
         before = self.git(self.root, "status", "--porcelain", "--ignored")
