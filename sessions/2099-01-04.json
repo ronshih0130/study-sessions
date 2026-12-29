@@ -6,6 +6,31 @@
   "title": "TEST sample: who should pay for the power behind AI?",
   "hook": "This is a sample used to show the format. Data centre electricity demand is rising faster than many grid plans assumed.",
   "key_question": "When a new data centre needs new power lines, who should pay for them?",
+  "explainer": {
+    "title": "TEST sample: power lines and who pays",
+    "minutes": 4,
+    "sections": [
+      {
+        "heading": "What is changing",
+        "paragraphs": [
+          "This is sample text that shows how the article looks. A grid is built to meet the busiest hour of the year, and a very large new customer can move that hour.",
+          "When that happens, someone has to pay for more lines and more power plants."
+        ]
+      },
+      {
+        "heading": "Why it is hard",
+        "paragraphs": [
+          "The customer may arrive later than planned, use less than promised, or leave. The equipment stays, and so does its cost."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "International Energy Agency: Energy and AI",
+        "url": "https://www.iea.org/reports/energy-and-ai"
+      }
+    ]
+  },
   "background": [
     "Grid upgrades are usually paid for by all customers together, spread across their bills over many years.",
     "A single large customer can now need as much power as a small city, which puts that habit under strain."
