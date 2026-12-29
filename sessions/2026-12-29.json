@@ -1,0 +1,249 @@
+{
+  "date": "2026-12-29",
+  "day": "Tue",
+  "duration_min": 45,
+  "area": "climate-science",
+  "title": "El Niño: how a warm ocean becomes a food price",
+  "hook": "A very strong El Niño is near its peak right now. NOAA said on 10 December that it will likely peak within a month or two and then weaken, but its effects on harvests and prices are expected to run through 2027.",
+  "key_question": "When a warm patch of ocean leads to hunger thousands of miles away, how much of that is nature and how much is human choice?",
+  "background": [
+    "In a normal year, trade winds blow west along the equator and push warm surface water toward Asia. Cold, nutrient-rich water rises off South America to replace it. During El Niño the winds weaken and the warm water moves back east.",
+    "The change feeds itself. Warmer water in the east weakens the winds, and weaker winds let more warm water move east. Scientists call this loop the Bjerknes feedback. Rainfall follows the warm water, so some regions tend to dry out while others flood.",
+    "Here is the puzzle. One December news report says world rice output may fall only 2.3 percent and grain stocks are heading for a record high. The same report says the Thai benchmark rice price rose 20.8 percent in under a year. A small loss of supply does not explain that on its own.",
+    "Sources also disagree on how big this event is. Some call it the strongest on record. NOAA, using an index that removes the general warming of the tropics, gives about a 1 in 4 chance that it reaches its historic category. Both can be true, because they measure different things."
+  ],
+  "key_terms": [
+    {
+      "term": "Trade winds",
+      "meaning": "Steady winds that blow from east to west near the equator."
+    },
+    {
+      "term": "Upwelling",
+      "meaning": "Cold, nutrient-rich deep water rising to the surface. It feeds fisheries off Peru, and El Niño weakens it."
+    },
+    {
+      "term": "RONI",
+      "meaning": "Relative Oceanic Niño Index. It compares the El Niño region with the rest of the tropics, so background warming is not counted as El Niño."
+    },
+    {
+      "term": "Attribution study",
+      "meaning": "Research that estimates how much human-caused warming changed the odds or strength of one event."
+    },
+    {
+      "term": "Export restriction",
+      "meaning": "A tax, limit or ban on selling a crop abroad. It protects buyers at home and tends to raise prices for importers."
+    }
+  ],
+  "readings": [
+    {
+      "title": "What are El Niño and La Niña?",
+      "publisher": "NOAA National Ocean Service",
+      "url": "https://oceanservice.noaa.gov/facts/ninonina.html",
+      "minutes": 3,
+      "angle": "The mechanism. Read this first.",
+      "paywall": false
+    },
+    {
+      "title": "El Niño threatens global food supply with price pressures through 2027",
+      "publisher": "Philippine News Agency / Anadolu",
+      "url": "https://www.pna.gov.ph/article/el-nino-threatens-global-food-supply-with-price-pressures-through-2027",
+      "minutes": 4,
+      "angle": "The human cost: which crops, which countries, who pays.",
+      "paywall": false
+    },
+    {
+      "title": "Climate change has made powerful El Niño '6.5 times more likely'",
+      "publisher": "Carbon Brief",
+      "url": "https://carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely",
+      "minutes": 7,
+      "angle": "The scientific argument. Look for the outside experts who are not convinced.",
+      "paywall": false
+    }
+  ],
+  "agenda": [
+    {
+      "title": "Explain it simply",
+      "minutes": 5,
+      "prompts": [
+        "One person explains El Niño in one minute, without notes.",
+        "The other adds one thing that was missing or unclear."
+      ]
+    },
+    {
+      "title": "Root cause",
+      "minutes": 10,
+      "prompts": [
+        "Draw the loop between wind and water together. What starts it, and what could stop it?",
+        "Why would weaker winds across the Pacific hurt fishing in Peru?"
+      ]
+    },
+    {
+      "title": "Impact through different lenses",
+      "minutes": 15,
+      "prompts": [
+        "Each person picks two lenses below and argues from that point of view.",
+        "Solve the puzzle: if supply falls only a little, why can prices rise so much?",
+        "Who could gain from this El Niño?"
+      ]
+    },
+    {
+      "title": "The debate: is climate change making El Niño stronger?",
+      "minutes": 10,
+      "prompts": [
+        "One person defends the 6.5 times finding. The other makes the case for caution. Swap after four minutes.",
+        "The study used forecasts, not the finished event. How much does that matter to you?"
+      ]
+    },
+    {
+      "title": "Wrap up",
+      "minutes": 5,
+      "prompts": [
+        "Go back to the key question: nature or human choice? Give a rough percentage and one reason.",
+        "Each person writes one prediction."
+      ]
+    }
+  ],
+  "lenses": [
+    {
+      "name": "A farmer in Malawi",
+      "question": "The rains may fail this season. What can you do before that happens, and what is out of your hands?"
+    },
+    {
+      "name": "India's government",
+      "question": "Do you restrict rice exports to keep food cheap at home, knowing that poorer importers will pay more?"
+    },
+    {
+      "name": "A commodity trader",
+      "question": "Are you making a shortage worse, or giving everyone an early warning?"
+    },
+    {
+      "name": "An aid agency",
+      "question": "Forecasts came months ahead. Why does money often arrive only after a crisis is visible?"
+    },
+    {
+      "name": "A family in California",
+      "question": "Where would you notice this El Niño first: the weather, the grocery bill, or not at all?"
+    }
+  ],
+  "predictions_prompt": "By 30 June 2027, will India have put a new tax or limit on non-basmati rice exports? Give a probability from 0 to 100 percent and one reason. Check the answer together in July.",
+  "backup_topic": {
+    "title": "Why are countries paying people to have children?",
+    "one_line": "Falling birth rates, what governments have tried, and whether any of it works."
+  },
+  "explainer": {
+    "title": "The warm ocean and the price of rice",
+    "minutes": 4,
+    "sections": [
+      {
+        "heading": "What is El Niño?",
+        "paragraphs": [
+          "In a normal year, steady winds blow from the Americas toward Asia. They push warm water west, and rain follows it. Near South America, cold water rises and brings food for fish.",
+          "In an El Niño year, those winds weaken. The warm water slides back east, and the rain moves with it. Less cold water rises, so fish have less to eat."
+        ],
+        "figures": [
+          {
+            "src": "assets/2026-12-29/normal-year.svg",
+            "alt": "Cross-section of the Pacific in a normal year. Strong winds blow from South America toward Asia, warm water piles up near Asia with rain above it, and cold water rises near South America.",
+            "caption": "Normal year: strong winds keep the warm water, and the rain, near Asia."
+          },
+          {
+            "src": "assets/2026-12-29/el-nino-year.svg",
+            "alt": "Cross-section of the Pacific in an El Niño year. Winds are weak, warm water spreads east, rain moves east, Asia is drier, and less cold water rises near South America.",
+            "caption": "El Niño year: weak winds let the warm water, and the rain, move east."
+          }
+        ]
+      },
+      {
+        "heading": "Why does it grow?",
+        "paragraphs": [
+          "El Niño feeds itself. Weak winds let warm water move east. That makes east and west closer in temperature, and the winds get weaker still.",
+          "It does not promise a drought or a flood anywhere. It changes the odds."
+        ],
+        "figures": [
+          {
+            "src": "assets/2026-12-29/feedback-loop.svg",
+            "alt": "A loop with three steps: trade winds get weaker, warm water moves east, the east-west heat gap shrinks, and the winds weaken again.",
+            "caption": "Each step makes the next one stronger."
+          }
+        ]
+      },
+      {
+        "heading": "How does it reach our food?",
+        "paragraphs": [
+          "This El Niño is very strong. On 10 December, NOAA said it will probably peak in the next month or two. But food moves more slowly than weather, so the effects can last long after the ocean cools.",
+          "Palm oil, for example, can take six to twelve months to show the damage."
+        ],
+        "figures": [
+          {
+            "src": "assets/2026-12-29/ocean-to-price.svg",
+            "alt": "Five steps from top to bottom: the ocean warms, rain shifts, harvests change, people react, food costs more.",
+            "caption": "The first three steps are mostly nature. Step four is people."
+          }
+        ]
+      },
+      {
+        "heading": "The puzzle",
+        "paragraphs": [
+          "The world may grow only about 2.3 percent less rice. Yet one common Thai rice price rose about 21 percent in under a year. Why?",
+          "People react to what they fear. Importers buy early. Exporters keep more at home. India banned some rice exports in 2023, and Indian media say a new export tax is being considered.",
+          "Fuel, fertilizer and shipping cost more too, so El Niño is not the only cause."
+        ],
+        "figures": [
+          {
+            "src": "assets/2026-12-29/small-shortage-big-price.svg",
+            "alt": "Bar chart. World rice harvest forecast: down 2.3 percent. Thai rice price from December 2025 to November 2026: up 20.8 percent.",
+            "caption": "The price moved about nine times as much as the harvest."
+          }
+        ]
+      },
+      {
+        "heading": "Who feels it most?",
+        "paragraphs": [
+          "Food takes about 25 percent of household spending in developing economies, and about 15 percent in richer ones. So the same price rise hurts more.",
+          "The World Food Programme estimates at least 49 million more people could face serious hunger by the end of 2027. Southern Africa is a major worry. Its last harvest was good, so it has a cushion, but the next one may fail."
+        ]
+      },
+      {
+        "heading": "Is climate change making it stronger?",
+        "paragraphs": [
+          "A new study says warming made an event like this about 6.5 times more likely. Its models range from about 3 to 18 times.",
+          "Some experts call the method sound. Others want to wait, because the study used forecasts, not the finished event. Many scientists see a link. How strong it is remains an open question."
+        ]
+      },
+      {
+        "heading": "Think about this",
+        "paragraphs": [
+          "We cannot stop El Niño, but we can see it coming months ahead. What we store, share and spend early is up to people.",
+          "So when a warm ocean leads to hunger far away, how much is nature, and how much is us?"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "NOAA Climate Prediction Center, El Niño update, 10 December 2026",
+        "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
+      },
+      {
+        "title": "NOAA National Ocean Service, What are El Niño and La Niña?",
+        "url": "https://oceanservice.noaa.gov/facts/ninonina.html"
+      },
+      {
+        "title": "Philippine News Agency / Anadolu, 24 December 2026",
+        "url": "https://www.pna.gov.ph/article/el-nino-threatens-global-food-supply-with-price-pressures-through-2027"
+      },
+      {
+        "title": "FEWS NET, El Niño food security impacts, October 2026",
+        "url": "https://fews.net/global/special-report/october-2026"
+      },
+      {
+        "title": "Carbon Brief, 1 December 2026",
+        "url": "https://carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely"
+      },
+      {
+        "title": "4Hunger, El Niño reaches Asia, September 2026",
+        "url": "https://www.4hunger.org/p/the-half-of-the-world-that-has-only"
+      }
+    ]
+  },
+  "issue": 2
+}

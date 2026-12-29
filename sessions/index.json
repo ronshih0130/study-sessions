@@ -1,3 +1,14 @@
 {
-  "sessions": []
+  "sessions": [
+    {
+      "date": "2026-12-29",
+      "day": "Tue",
+      "title": "El Niño: how a warm ocean becomes a food price",
+      "area": "climate-science",
+      "duration_min": 45,
+      "hook": "A very strong El Niño is near its peak right now. NOAA said on 10 December that it will likely peak within a month or two and then weaken, but its effects on harvests and prices are expected to run through 2027.",
+      "key_question": "When a warm patch of ocean leads to hunger thousands of miles away, how much of that is nature and how much is human choice?",
+      "issue": 2
+    }
+  ]
 }
