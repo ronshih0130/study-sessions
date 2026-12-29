@@ -1,0 +1,77 @@
+:root {
+  color-scheme: light dark;
+  --bg: #f7f5f0; --card: #fffefb; --text: #1f2328; --muted: #5c6066; --line: #dcd8ce;
+  --accent: #0f5f63; --on-accent: #ffffff;
+  --done: #1d6b34; --skipped: #5c6066; --missed: #8a4b00; --upcoming: #1f5590;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #15171a; --card: #1d2024; --text: #e8e6e1; --muted: #a7a9ad; --line: #353a40;
+    --accent: #6cc4c4; --on-accent: #08191a;
+    --done: #7fd096; --skipped: #a7a9ad; --missed: #e8b061; --upcoming: #8bbcf2;
+  }
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0 auto; max-width: 42rem; padding: 1.25rem 1rem 3rem;
+  background: var(--bg); color: var(--text);
+  font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  overflow-wrap: anywhere;
+}
+h1, h2, h3 { line-height: 1.3; margin: 0 0 .5rem; }
+h1 { font-size: 1.6rem; }
+h2 { font-size: 1.2rem; }
+h3 { font-size: 1.05rem; }
+p { margin: 0 0 .75rem; }
+a { color: var(--accent); text-underline-offset: .15em; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+header { margin-bottom: 1.25rem; }
+header a { display: inline-block; padding: .5rem 0; }
+header p { margin: 0; }
+section { margin-top: 1.75rem; }
+ul, ol { padding-left: 1.25rem; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; top: .5rem; background: var(--card); padding: .5rem; }
+.muted, .meta { color: var(--muted); }
+.meta { font-size: .9rem; margin-bottom: .35rem; }
+.eyebrow { text-transform: uppercase; letter-spacing: .08em; font-size: .8rem; font-weight: 700; color: var(--accent); margin-bottom: .25rem; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: .75rem; padding: 1.1rem; margin-top: 0; }
+.next { border-top: 4px solid var(--accent); }
+.done-box { margin-top: 2rem; }
+.done-box p:last-child, .card p:last-child { margin-bottom: 0; }
+.question { border-left: 3px solid var(--accent); padding-left: .75rem; font-weight: 600; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; }
+.button {
+  display: inline-block; background: var(--accent); color: var(--on-accent);
+  padding: .7rem 1.2rem; border-radius: .5rem; font-weight: 600; text-decoration: none;
+}
+.badge { display: inline-block; border: 1px solid currentColor; border-radius: 99px; padding: 0 .6rem; font-size: .8rem; font-weight: 600; white-space: nowrap; }
+.badge.done { color: var(--done); }
+.badge.skipped { color: var(--skipped); }
+.badge.missed { color: var(--missed); }
+.badge.upcoming { color: var(--upcoming); }
+.badge.unknown, .badge.loading { color: var(--muted); }
+.notice { border: 1px solid var(--missed); border-radius: .5rem; padding: .6rem .8rem; }
+.progress { margin: 1.25rem 0 0; font-weight: 600; }
+.history, .readings { list-style: none; padding: 0; margin: 0; }
+.history li { display: flex; align-items: center; justify-content: space-between; gap: .75rem; border-top: 1px solid var(--line); }
+.history a { flex: 1; min-width: 0; padding: .7rem 0; text-decoration: none; }
+.history span, .readings li > * { display: block; }
+.title { font-weight: 600; }
+.readings li { border-top: 1px solid var(--line); padding: .75rem 0; }
+.paywall { margin-left: .5rem; border: 1px solid var(--missed); color: var(--missed); border-radius: .25rem; padding: 0 .35rem; font-size: .75rem; font-weight: 700; }
+.minutes { color: var(--muted); font-weight: 400; font-size: .9rem; margin-left: .5rem; white-space: nowrap; }
+.agenda > li { margin-bottom: 1rem; }
+dt { font-weight: 600; }
+dd { margin: 0 0 .75rem; }
+.readings .print-url { display: none; }
+@media print {
+  :root { --bg: #fff; --card: #fff; --text: #000; --muted: #333; --line: #999; --accent: #000; --on-accent: #fff; --done: #000; --skipped: #000; --missed: #000; --upcoming: #000; }
+  body { max-width: none; padding: 0; font-size: 11pt; }
+  header, .skip, .button, .done-box, .notice { display: none !important; }
+  .readings .print-url { display: block; font-size: 9pt; }
+  h2, h3 { break-after: avoid; }
+  li, dt { break-inside: avoid; }
+}

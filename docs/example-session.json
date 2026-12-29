@@ -1,0 +1,33 @@
+{
+  "date": "2099-01-04",
+  "day": "Sun",
+  "duration_min": 60,
+  "area": "technology",
+  "title": "TEST sample: who should pay for the power behind AI?",
+  "hook": "This is a sample used to show the format. Data centre electricity demand is rising faster than many grid plans assumed.",
+  "key_question": "When a new data centre needs new power lines, who should pay for them?",
+  "background": [
+    "Grid upgrades are usually paid for by all customers together, spread across their bills over many years.",
+    "A single large customer can now need as much power as a small city, which puts that habit under strain."
+  ],
+  "key_terms": [
+    { "term": "Interconnection queue", "meaning": "The waiting list of projects that want to connect to the grid." },
+    { "term": "Rate base", "meaning": "The investment a utility is allowed to earn a return on through customer bills." }
+  ],
+  "readings": [
+    { "title": "Energy and AI", "publisher": "International Energy Agency", "url": "https://www.iea.org/reports/energy-and-ai", "minutes": 10, "angle": "The size of the demand question, with scenarios.", "paywall": false },
+    { "title": "Electricity explained", "publisher": "US Energy Information Administration", "url": "https://www.eia.gov/energyexplained/electricity/", "minutes": 8, "angle": "How power gets from plant to socket.", "paywall": false }
+  ],
+  "agenda": [
+    { "title": "What we read", "minutes": 10, "prompts": ["One thing that surprised you", "One claim you doubt"] },
+    { "title": "Who pays", "minutes": 30, "prompts": ["Make the case for the data centre paying everything", "Make the case for sharing the cost"] },
+    { "title": "Where we land", "minutes": 15, "prompts": ["What would change your mind?"] },
+    { "title": "Predictions", "minutes": 5, "prompts": [] }
+  ],
+  "lenses": [
+    { "name": "Fairness", "question": "Who benefits, and who carries the risk if the demand never arrives?" },
+    { "name": "Incentives", "question": "What does each payment rule encourage companies to do?" }
+  ],
+  "predictions_prompt": "Within two years, will your regulator create a separate rate class for very large loads? Give a probability.",
+  "backup_topic": { "title": "Water use by data centres", "one_line": "Local limits are becoming a siting question." }
+}
