@@ -84,6 +84,21 @@ def _objects(value, where, keys, errors):
             yield f"{where}[{i}]", item
 
 
+def _explainer(value, errors):
+    if not _object(value, "explainer", ("title", "minutes", "sections", "sources"), errors):
+        return
+    _text(value["title"], "explainer.title", errors)
+    if _minutes(value["minutes"], "explainer.minutes", errors) > 10:
+        errors.append("explainer.minutes: must be 1 to 10")
+    for where, part in _objects(value["sections"], "explainer.sections", ("heading", "paragraphs"), errors):
+        _text(part["heading"], f"{where}.heading", errors)
+        for i, paragraph in enumerate(_list(part["paragraphs"], f"{where}.paragraphs", errors)):
+            _text(paragraph, f"{where}.paragraphs[{i}]", errors)
+    for where, source in _objects(value["sources"], "explainer.sources", ("title", "url"), errors):
+        _text(source["title"], f"{where}.title", errors)
+        _https(source["url"], f"{where}.url", errors)
+
+
 def validate(data, published=()):
     """Return a list of problems. `published` is the list of already published sessions."""
     errors = []
@@ -93,6 +108,8 @@ def validate(data, published=()):
     if not isinstance(data, dict):
         return ["session: must be a JSON object"]
     data = {k: v for k, v in data.items() if k != "issue"}  # the script owns this field
+    if "explainer" in data:  # optional
+        _explainer(data.pop("explainer"), errors)
     if not _object(data, "session", fields, errors):
         return errors
 

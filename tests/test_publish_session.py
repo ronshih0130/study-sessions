@@ -31,7 +31,7 @@ class ValidationTests(unittest.TestCase):
         self.assertEqual(ps.validate(EXAMPLE), [])
 
     def test_every_required_field(self):
-        for key in EXAMPLE:
+        for key in set(EXAMPLE) - {"explainer"}:
             data = sample()
             del data[key]
             self.assertError(data, key)
@@ -73,6 +73,22 @@ class ValidationTests(unittest.TestCase):
         data = sample()
         data["readings"][0]["paywall"] = "no"
         self.assertError(data, "true or false")
+
+    def test_explainer_is_optional_but_checked(self):
+        data = sample()
+        del data["explainer"]
+        self.assertEqual(ps.validate(data), [])
+
+        def bad(text, **changes):
+            self.assertError(sample(explainer=dict(EXAMPLE["explainer"], **changes)), text)
+        bad("1 to 10", minutes=11)
+        bad("positive whole number", minutes=0)
+        bad("explainer.title", title="")
+        bad("explainer.sections", sections=[])
+        bad("paragraphs", sections=[{"heading": "h", "paragraphs": []}])
+        bad("explainer.sources", sources=[])
+        bad("https URL", sources=[{"title": "t", "url": "http://example.org"}])
+        self.assertError(sample(explainer="text"), "explainer: must be an object")
 
     def test_area(self):
         self.assertError(sample(area="sport"), "must be one of")
@@ -186,6 +202,8 @@ class PublishTests(unittest.TestCase):
         self.publish()
         self.assertEqual(self.github.creates, 1)
         self.assertIn("New @\u200bsomeone title", self.github.issues[1]["title"])
+        live = json.loads(self.git(self.origin, "show", "main:sessions/2099-01-04.json"))
+        self.assertEqual((live["title"], live["issue"], self.commits()), ("New @someone title", 1, 3))
 
     def test_dry_run_touches_nothing(self):
         before = self.git(self.root, "status", "--porcelain", "--ignored")

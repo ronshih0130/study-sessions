@@ -59,6 +59,9 @@ ul, ol { padding-left: 1.25rem; }
 .history li { display: flex; align-items: center; justify-content: space-between; gap: .75rem; border-top: 1px solid var(--line); }
 .history a { flex: 1; min-width: 0; padding: .7rem 0; text-decoration: none; }
 .history span, .readings li > * { display: block; }
+.explainer { font-size: 1.125rem; line-height: 1.7; max-width: 36rem; }
+.explainer h3 { margin-top: 1.25rem; }
+.explainer .sources { font-size: .95rem; }
 .title { font-weight: 600; }
 .readings li { border-top: 1px solid var(--line); padding: .75rem 0; }
 .paywall { margin-left: .5rem; border: 1px solid var(--missed); color: var(--missed); border-radius: .25rem; padding: 0 .35rem; font-size: .75rem; font-weight: 700; }
@@ -66,12 +69,12 @@ ul, ol { padding-left: 1.25rem; }
 .agenda > li { margin-bottom: 1rem; }
 dt { font-weight: 600; }
 dd { margin: 0 0 .75rem; }
-.readings .print-url { display: none; }
+.print-url { display: none; }
 @media print {
   :root { --bg: #fff; --card: #fff; --text: #000; --muted: #333; --line: #999; --accent: #000; --on-accent: #fff; --done: #000; --skipped: #000; --missed: #000; --upcoming: #000; }
   body { max-width: none; padding: 0; font-size: 11pt; }
   header, .skip, .button, .done-box, .notice { display: none !important; }
-  .readings .print-url { display: block; font-size: 9pt; }
+  .print-url { display: block; font-size: 9pt; }
   h2, h3 { break-after: avoid; }
   li, dt { break-inside: avoid; }
 }

@@ -53,7 +53,8 @@ async function fetchIssues() {
   try {
     const issues = new Map();
     for (let page = 1; ; page += 1) {
-      const response = await fetch(`${API}&page=${page}`,
+      // The extra parameter skips GitHub's shared 60-second cache.
+      const response = await fetch(`${API}&page=${page}&t=${Date.now()}`,
         { cache: 'no-cache', headers: { Accept: 'application/vnd.github+json' } });
       if (!response.ok) return null;
       const batch = await response.json();
@@ -192,6 +193,21 @@ function reading(r) {
     url ? el('span', { class: 'print-url' }, url) : null);
 }
 
+function explainer(e) {
+  return el('section', { class: 'explainer' },
+    el('p', { class: 'eyebrow' }, 'Start here: our short read'),
+    el('h2', null, e.title),
+    el('p', { class: 'meta' }, `${e.minutes} min read`),
+    e.sections.map((part) => [el('h3', null, part.heading), part.paragraphs.map((p) => el('p', null, p))]).flat(2),
+    el('h3', null, 'Sources'),
+    el('ul', { class: 'sources' }, e.sources.map((source) => {
+      const url = httpsUrl(source.url);
+      return el('li', null,
+        url ? el('a', { href: url, rel: 'noopener noreferrer', target: '_blank' }, source.title) : source.title,
+        url ? el('span', { class: 'print-url' }, url) : null);
+    })));
+}
+
 function drawSession(s) {
   const status = el('span', { id: 'status', role: 'status' });
   const done = Number.isInteger(s.issue) && s.issue > 0
@@ -199,7 +215,7 @@ function drawSession(s) {
       el('p', { class: 'actions' },
         el('a', { class: 'button', href: `https://github.com/${REPO}/issues/${s.issue}`, rel: 'noopener noreferrer', target: '_blank' }, 'Mark as done'),
         status),
-      el('p', { class: 'muted' }, 'Closing the issue on GitHub is what marks it done. Close as not planned to skip.'))
+      el('p', { class: 'muted' }, 'Closing the issue on GitHub is what marks it done. Close as not planned to skip. The status can take a minute to update.'))
     : status;
 
   document.title = `${s.title} - Study sessions`;
@@ -208,9 +224,10 @@ function drawSession(s) {
     el('h1', null, s.title),
     el('p', null, s.hook),
     el('p', { class: 'question' }, s.key_question),
+    s.explainer ? explainer(s.explainer) : null,
     section('Background', s.background.map((p) => el('p', null, p))),
     section('Key terms', el('dl', null, s.key_terms.map((t) => [el('dt', null, t.term), el('dd', null, t.meaning)]).flat())),
-    section('Readings', el('ul', { class: 'readings' }, s.readings.map(reading))),
+    section(s.explainer ? 'Go deeper (optional)' : 'Readings', el('ul', { class: 'readings' }, s.readings.map(reading))),
     section('Agenda', el('ol', { class: 'agenda' }, s.agenda.map((a) => el('li', null,
       el('h3', null, a.title, el('span', { class: 'minutes' }, `${a.minutes} min`)),
       a.prompts.length ? el('ul', null, a.prompts.map((p) => el('li', null, p))) : null)))),

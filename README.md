@@ -21,7 +21,8 @@ The script validates the file, opens the session's issue, writes `sessions/<date
 
 ### Rules it enforces
 
-- All fields present and no unknown ones (`issue` is filled in by the script).
+- All fields present and no unknown ones (`issue` is filled in by the script). Only `explainer` is optional.
+- `explainer`, our own short article: `title`, `minutes` (1 to 10, not part of the reading limit), `sections` (`heading`, `paragraphs`) and `sources` (`title`, `https` `url`). The page shows it first and labels the readings "Go deeper (optional)".
 - `day` is `Mon`, `Tue`, `Wed`, `Thu`, `Fri`, `Sat` or `Sun` and matches `date`.
 - Agenda minutes add up to `duration_min`.
 - 2 or 3 readings, 20 minutes at most in total, `https` links only.
@@ -42,6 +43,8 @@ Each session has one issue with the `session` label. The page reads the issue's 
 "Mark as done" on a session page opens its issue; closing it marks it done. Reopening undoes it. You need a GitHub account with access to this repository to close the issue.
 
 The streak counts done sessions in a row, newest first. A skipped or not-checked session ends it.
+
+A change can take about a minute to appear, because GitHub caches unsigned reads.
 
 GitHub allows about 60 status reads per hour from one network without signing in. Past that, the page says the status is unavailable for a while.
 
