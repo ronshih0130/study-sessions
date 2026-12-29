@@ -74,7 +74,8 @@
       "minutes": 10,
       "prompts": [
         "Draw the loop between wind and water together. What starts it, and what could stop it?",
-        "Why would weaker winds across the Pacific hurt fishing in Peru?"
+        "Why would weaker winds across the Pacific hurt fishing in Peru?",
+        "Look at the comparison chart. Why can two El Niños of similar strength have such different results?"
       ]
     },
     {
@@ -83,7 +84,7 @@
       "prompts": [
         "Each person picks two lenses below and argues from that point of view.",
         "Solve the puzzle: if supply falls only a little, why can prices rise so much?",
-        "Who could gain from this El Niño?"
+        "Bring it home: name one thing in your kitchen, one relative, and one trip this El Niño could touch. Which effect is direct, and which is a guess?"
       ]
     },
     {
@@ -121,8 +122,12 @@
       "question": "Forecasts came months ahead. Why does money often arrive only after a crisis is visible?"
     },
     {
-      "name": "A family in California",
-      "question": "Where would you notice this El Niño first: the weather, the grocery bill, or not at all?"
+      "name": "An Asian family in America",
+      "question": "Your home and your relatives sit on opposite sides of the Pacific. Which side worries you more this year, and what would you do about it?"
+    },
+    {
+      "name": "A ski town",
+      "question": "You get a snow-heavy year, but the roads keep closing. Is that a good season? What if you depend on Washington snow instead?"
     }
   ],
   "predictions_prompt": "By 30 June 2027, will India have put a new tax or limit on non-basmati rice exports? Give a probability from 0 to 100 percent and one reason. Check the answer together in July.",
@@ -132,7 +137,7 @@
   },
   "explainer": {
     "title": "The warm ocean and the price of rice",
-    "minutes": 4,
+    "minutes": 8,
     "sections": [
       {
         "heading": "What is El Niño?",
@@ -168,6 +173,35 @@
         ]
       },
       {
+        "heading": "How does this one compare?",
+        "paragraphs": [
+          "By NOAA's newer measure, which adjusts for warmer oceans everywhere, this El Niño is close to the big one of 1997. By the older measure, it is the strongest since 1950. Part of that gap is the warming of the whole ocean.",
+          "But a stronger El Niño does not always mean a bigger impact. In 1997-98, San Francisco got twice its normal rain, and storms killed 17 people in California. In 2015-16, El Niño was about as strong, yet San Francisco had a normal year and Los Angeles got only half its usual rain. Worldwide, that same event affected about 60 million people.",
+          "The 2023-24 El Niño was weaker. Still, rice reached its highest price since 2008, after India limited exports."
+        ],
+        "figures": [
+          {
+            "src": "assets/2026-12-29/then-and-now.svg",
+            "alt": "Line chart of Pacific warmth in four El Niño events. In September to November the current event is at 2.15 degrees, close to 2.22 in 1997 and above 2.03 in 2015 and 1.30 in 2023.",
+            "caption": "September to November: 2.15 °C now, 2.22 in 1997, 2.03 in 2015 and 1.30 in 2023. The other lines show what came next."
+          }
+        ]
+      },
+      {
+        "heading": "Where in the world?",
+        "paragraphs": [
+          "Move the rain, and the whole map changes. Southeast Asia and southern Africa often turn dry. The southern US, coastal Peru and East Africa often turn wet.",
+          "So one patch of warm water can bring floods to one side of the Pacific and drought to the other."
+        ],
+        "figures": [
+          {
+            "src": "assets/2026-12-29/world-impacts.svg",
+            "alt": "World map centered on the Pacific. Often drier: Southeast Asia, South Asia in summer, northern Australia, southern Africa, northern South America. Often wetter: southern US, coastal Peru and Ecuador, southern Brazil and Argentina, East Africa. Often warmer in winter: western Canada, northern US and Japan.",
+            "caption": "Typical patterns, not promises. Seasons differ from place to place."
+          }
+        ]
+      },
+      {
         "heading": "How does it reach our food?",
         "paragraphs": [
           "This El Niño is very strong. On 10 December, NOAA said it will probably peak in the next month or two. But food moves more slowly than weather, so the effects can last long after the ocean cools.",
@@ -193,6 +227,30 @@
             "src": "assets/2026-12-29/small-shortage-big-price.svg",
             "alt": "Bar chart. World rice harvest forecast: down 2.3 percent. Thai rice price from December 2025 to November 2026: up 20.8 percent.",
             "caption": "The price moved about nine times as much as the harvest."
+          }
+        ]
+      },
+      {
+        "heading": "Close to home: Asian families in America",
+        "paragraphs": [
+          "If you live in America and have roots in Asia, you stand on both sides of this ocean. The storm outside your window and the dry field near your relatives can share one cause.",
+          "Look at your rice bag. More than 60 percent of US rice imports are fragrant rice from Asia, mostly Thai jasmine, plus basmati from India and Pakistan. That bag depends on Asian rain and Asian export rules. Calrose, common in sushi and everyday Japanese and Korean cooking, is mostly grown in California. US officials left their price forecast for California rice unchanged this month. So two bags on the same shelf can have very different years.",
+          "El Niño is not the only reason a bag costs more. Trade sources report an extra 12.5 percent US tariff on Thai rice since July. A closed border between Thailand and Cambodia also pushed up the price of Thai jasmine.",
+          "Now call home. The Philippines is expected to import a record-level 6 million tons of rice. In Taiwan, forecasters expected a warm winter, with a risk of long heat in spring and summer 2027. Cold snaps can still happen. If older relatives live there, heat may matter more to them than the price of rice."
+        ]
+      },
+      {
+        "heading": "What does it mean for skiers?",
+        "paragraphs": [
+          "El Niño often pushes the winter storm track south. In six strong El Niño winters, Lake Tahoe and New Mexico usually ended with extra snow, while Washington had less. Colorado was close to normal.",
+          "Six winters is a small sample. In 1991-92, also an El Niño winter, North Tahoe ended with only 62 percent of its normal snow. Warm storms can also bring rain to the lower slopes, and big storms close roads.",
+          "In Japan, El Niño often means weaker cold winds and less snow. One study of five El Niño winters found 88 percent of normal on average. But places differ: so far this season, one tracker shows Niseko near average and Nozawa far below."
+        ],
+        "figures": [
+          {
+            "src": "assets/2026-12-29/ski-snowpack.svg",
+            "alt": "Bar chart of median April 1 snowpack in six strong El Niño winters, percent of normal: Taos 156, South Lake Tahoe 138, North Lake Tahoe 129, Cottonwoods Utah 108, Vail area 97, Big Sky 89, Stevens Pass 76.",
+            "caption": "Middle value of six strong El Niño winters since 1972, measured on April 1."
           }
         ]
       },
@@ -242,6 +300,70 @@
       {
         "title": "4Hunger, El Niño reaches Asia, September 2026",
         "url": "https://www.4hunger.org/p/the-half-of-the-world-that-has-only"
+      },
+      {
+        "title": "NOAA, El Niño strength by season since 1950 (adjusted index)",
+        "url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt"
+      },
+      {
+        "title": "NOAA, El Niño strength by season since 1950 (older index)",
+        "url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt"
+      },
+      {
+        "title": "SFBayWeather, El Niño 1997-98 and 2026-27 in the Bay Area",
+        "url": "https://www.sfbayweather.com/learn/el-nino-1997-98-bay-area"
+      },
+      {
+        "title": "World Health Organization, El Niño affects more than 60 million people (2016)",
+        "url": "https://www.who.int/news-room/feature-stories/detail/el-ni%C3%B1o-affects-more-than-60-million-people"
+      },
+      {
+        "title": "USDA, rice prices and India's 2023 export limits",
+        "url": "https://www.ers.usda.gov/data-products/charts-of-note/107638"
+      },
+      {
+        "title": "World Meteorological Organization, El Niño update, 22 December 2026",
+        "url": "https://wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027"
+      },
+      {
+        "title": "NOAA, typical El Niño effects around the world",
+        "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/ensocycle/elninosfc.shtml"
+      },
+      {
+        "title": "USDA, US rice trade, October 2026",
+        "url": "https://www.ers.usda.gov/topics/crops/rice/trade"
+      },
+      {
+        "title": "USDA, Rice Outlook, 14 December 2026",
+        "url": "https://ers.usda.gov/media/30509/rcs-26k.pdf"
+      },
+      {
+        "title": "The Nation Thailand, Thai and Cambodian jasmine prices, August 2026",
+        "url": "https://www.nationthailand.com/business/trade/40069484"
+      },
+      {
+        "title": "DeThai Rice (a rice seller), US duty on Thai rice",
+        "url": "https://dethairice.com/how-to-import-thai-rice-into-the-usa/"
+      },
+      {
+        "title": "Focus Taiwan, heat outlook for 2027, July 2026",
+        "url": "https://focustaiwan.tw/society/202607050006"
+      },
+      {
+        "title": "Taiwan Central Weather Administration, November 2026",
+        "url": "https://www.cwa.gov.tw/Data/service/Newsbb/EN/Newsbb_20261118172440.pdf"
+      },
+      {
+        "title": "DisasterAWARE, El Niño and the 2026-27 ski season",
+        "url": "https://www.disasteraware.com/news-event/el-nino-ski-season-2026-27"
+      },
+      {
+        "title": "Japan Snowline, El Niño and snow in Japan",
+        "url": "https://japansnowline.com/en/guides/el-nino-japan-snow-2026-27/"
+      },
+      {
+        "title": "Japow Now, Japan snowfall this season",
+        "url": "https://www.japow-now.com/en/outlook"
       }
     ]
   },
