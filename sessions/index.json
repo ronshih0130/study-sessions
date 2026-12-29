@@ -1,14 +1,3 @@
 {
-  "sessions": [
-    {
-      "date": "2099-01-04",
-      "day": "Sun",
-      "title": "TEST sample: who should pay for the power behind AI?",
-      "area": "technology",
-      "duration_min": 60,
-      "hook": "This is a sample used to show the format. Data centre electricity demand is rising faster than many grid plans assumed.",
-      "key_question": "When a new data centre needs new power lines, who should pay for them?",
-      "issue": 1
-    }
-  ]
+  "sessions": []
 }
