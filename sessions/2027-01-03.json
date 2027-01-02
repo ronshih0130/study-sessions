@@ -1,0 +1,369 @@
+{
+  "date": "2027-01-03",
+  "day": "Sun",
+  "duration_min": 75,
+  "area": "technology",
+  "title": "Teen social media bans: can a law log kids off?",
+  "hook": "On 1 January, Greece began banning social media for under-15s, and Malaysia began age checks to keep under-16s off. Both follow Australia, where the first national ban just turned one. Studies there find that most teens are still scrolling.",
+  "key_question": "If most teens can get around a ban, is it still worth having, and who should carry the job of protecting them?",
+  "background": [
+    "On 10 December 2025, Australia told ten big platforms to take reasonable steps to keep under-16s from having accounts. Fines can now reach A$99 million, double the original maximum. Children and parents face no penalty.",
+    "One year on, the evidence so far points two ways. Use has barely moved. But children report less cyberbullying and less harmful content, and parents report fewer sexual messages. The researchers say they cannot prove that the law caused this.",
+    "The United States took another road. States sued the companies, and Meta and Snapchat agreed to daily time limits and night limits for users under 18. The Snapchat deal still needs a court's approval. Japan's expert panel chose safety rules over a blanket ban."
+  ],
+  "key_terms": [
+    {
+      "term": "Age assurance",
+      "meaning": "Any way of checking or guessing a user's age, such as an ID, a face scan, or clues from how the account is used."
+    },
+    {
+      "term": "Tipping point",
+      "meaning": "The moment when enough people change that everyone else wants to follow."
+    },
+    {
+      "term": "Network effect",
+      "meaning": "An app is worth more to you when your friends are on it, so it is hard to leave alone."
+    },
+    {
+      "term": "Duty of care",
+      "meaning": "A legal duty on companies to prevent harm they could see coming, rather than clean up afterwards."
+    },
+    {
+      "term": "Cause or coincidence?",
+      "meaning": "A before-and-after change does not prove the law did it. Other things changed in the same year."
+    }
+  ],
+  "readings": [
+    {
+      "title": "One year into Australia's social media ban, most teens are still scrolling",
+      "publisher": "The Conversation, via InDaily",
+      "url": "https://www.indailysa.com.au/news/in-depth/2026/12/08/one-year-into-australias-social-media-ban-most-teens-are-still-scrolling",
+      "minutes": 5,
+      "angle": "The researchers. What they measured, and what a small study cannot tell us.",
+      "paywall": false
+    },
+    {
+      "title": "The world's first social media ban can afford to fail",
+      "publisher": "Bloomberg Opinion, via The Star",
+      "url": "https://www.thestar.com.my/news/focus/2026/12/20/the-worlds-first-social-media-ban-can-afford-to-fail",
+      "minutes": 5,
+      "angle": "A hopeful skeptic explains why a leaky ban may still be worth it.",
+      "paywall": false
+    },
+    {
+      "title": "Age restrictions alone won't keep children safe online",
+      "publisher": "UNICEF",
+      "url": "https://www.unicef.org/press-releases/age-restrictions-alone-wont-keep-children-safe-online",
+      "minutes": 3,
+      "angle": "The child-rights worry: bans may backfire on the children who need connection most.",
+      "paywall": false
+    }
+  ],
+  "agenda": [
+    {
+      "title": "What is happening",
+      "minutes": 10,
+      "prompts": [
+        "One person explains the Australian ban in one minute, without notes. The other adds what was missing.",
+        "Accounts fell but use did not. How can both be true?"
+      ]
+    },
+    {
+      "title": "Root cause: why is it so hard to leave?",
+      "minutes": 15,
+      "prompts": [
+        "Draw the friend loop together. Where could you break it: the teen, the friends, the parents, the app, or the law?",
+        "Drinking-age laws seem to have worked better than gaming curfews. What is different about a phone?",
+        "Is the real problem the age of the user or the design of the app?"
+      ]
+    },
+    {
+      "title": "Impact through different lenses",
+      "minutes": 20,
+      "prompts": [
+        "Each person picks two lenses below and argues from that point of view.",
+        "Look at the map. Why might Japan and Australia look at the same problem and choose differently?",
+        "Bring it home: think of an Asian family spread across two or three countries. Which of these rules would they notice first? Which effects are direct, and which are guesses?"
+      ]
+    },
+    {
+      "title": "The debate: keep the ban or drop it?",
+      "minutes": 20,
+      "prompts": [
+        "One person argues that a leaky ban is better than none. The other argues that it does more harm than good. Swap after seven minutes.",
+        "Is it fair to make every adult prove their age to protect children? Where is your line?",
+        "What result, by the end of 2027, would change your mind?"
+      ]
+    },
+    {
+      "title": "Wrap up",
+      "minutes": 10,
+      "prompts": [
+        "If you wrote the law, what would it say? One rule for companies, one for families.",
+        "Return to the key question. Has your answer moved since the start?",
+        "Each person writes one prediction."
+      ]
+    }
+  ],
+  "lenses": [
+    {
+      "name": "A 14-year-old in Sydney",
+      "question": "Your friends plan everything in an app you are not allowed to have. What do you do, and what do you tell your parents?"
+    },
+    {
+      "name": "A parent",
+      "question": "Does the law give you support, or a new fight at home that you cannot win?"
+    },
+    {
+      "name": "A lonely or isolated teen",
+      "question": "The people who understand you are online. What do you lose, and who would notice?"
+    },
+    {
+      "name": "A platform",
+      "question": "You are told to remove young users, who are your future customers. How hard do you really try?"
+    },
+    {
+      "name": "A privacy defender",
+      "question": "To find the children, you must check everyone. Who keeps that data, and what if it leaks?"
+    },
+    {
+      "name": "A grandparent in Malaysia",
+      "question": "An app suddenly asks you to prove your age. Is it the real check or a scam?"
+    }
+  ],
+  "predictions_prompt": "The UK plans to ban social media accounts for under-16s from 26 May 2027. Will that ban be in force by 30 June 2027? Give a probability from 0 to 100 percent and one reason. Check the answer together in July.",
+  "backup_topic": {
+    "title": "Why are countries paying people to have children?",
+    "one_line": "Falling birth rates, what governments have tried, and the fight over whether cash works."
+  },
+  "explainer": {
+    "title": "The ban that most teens got around",
+    "minutes": 8,
+    "sections": [
+      {
+        "heading": "What happened?",
+        "paragraphs": [
+          "In December 2025, Australia became the first country to ban social media accounts for everyone under 16. It covers ten apps, including Instagram, TikTok, YouTube and Snapchat. The companies can be fined. Children and parents cannot.",
+          "About six months in, fewer children had accounts. But almost as many still used the apps. Some kept an old account. Some gave a false age. Some watch without logging in."
+        ],
+        "figures": [
+          {
+            "src": "assets/2027-01-03/accounts-and-use.svg",
+            "alt": "Bar chart of Australian children aged 10 to 15. Had an account on a covered app: 49.3 percent before, 42.3 percent six months in. Used a covered app in the past four weeks: 83.9 percent before, 81.0 percent six months in.",
+            "caption": "The drop in accounts is real. The small drop in use could be chance."
+          }
+        ]
+      },
+      {
+        "heading": "Why is it so hard to leave?",
+        "paragraphs": [
+          "Imagine you are 14 and you follow the rule. Your friends do not. Now you miss the jokes, the plans and the gossip. So you go back.",
+          "This is the heart of the problem. Social media is not like candy, which you can quit alone. Its value is other people."
+        ],
+        "figures": [
+          {
+            "src": "assets/2027-01-03/friend-loop.svg",
+            "alt": "A loop with three steps: friends are still on the app, leaving means missing out, teens get around the ban, and so friends are still on the app.",
+            "caption": "The loop keeps itself going."
+          }
+        ]
+      },
+      {
+        "heading": "The missing tipping point",
+        "paragraphs": [
+          "Researchers led from the University of Chicago asked Australian teens a smart question: how many others your age must stop before you would stop? The average answer was about two-thirds. In real life, the team estimates, only about one in four had stopped.",
+          "By the middle of 2026, the same team found, just 6 percent of underage users had stayed off. Nearly half of teens also saw rule-followers as less popular, though about as many saw no difference. If the popular kids stay, the researchers think, others may stay too."
+        ],
+        "figures": [
+          {
+            "src": "assets/2027-01-03/tipping-point.svg",
+            "alt": "Two grids of 100 dots. On the left, an estimated 27 of 100 teens aged 14 to 15 had stopped. On the right, 68 of 100 would have to stop first, according to the average answer from teens.",
+            "caption": "A wide gap between what happened and what teens say they need to see."
+          }
+        ]
+      },
+      {
+        "heading": "But did it help?",
+        "paragraphs": [
+          "Maybe. In a survey by the online safety regulator, fewer children saw harmful content or were bullied online. In a survey by another government body, fewer parents said their child had received sexual messages.",
+          "Be careful, though. Australia talked a lot about online harm before the ban began, and other rules changed too. The researchers say they cannot tell if the ban caused the drop. Serious distress did not clearly change."
+        ],
+        "figures": [
+          {
+            "src": "assets/2027-01-03/harms.svg",
+            "alt": "Bar chart of Australian children aged 10 to 15, before the ban and six months in. Saw harmful content: 37.9 to 29.9 percent. Were cyberbullied: 17.0 to 13.4 percent. Felt high distress: 7.4 to 6.8 percent, no clear change.",
+            "caption": "Two measures improved. The deeper one did not clearly move."
+          }
+        ]
+      },
+      {
+        "heading": "Who else is doing this?",
+        "paragraphs": [
+          "The idea is spreading fast. Greece and Malaysia both started new checks on 1 January. Indonesia says it has removed about five million underage accounts. The UK plans to start in May.",
+          "Not everyone agrees. France's top constitutional court struck down its first law, and the government is trying again. A Japanese panel said no to a blanket ban because children could lose a place to connect. It wants age checks and safety rules instead."
+        ],
+        "figures": [
+          {
+            "src": "assets/2027-01-03/world-rules.svg",
+            "alt": "World map. Age limit in force: Australia 16, Indonesia 16 for high-risk apps, Malaysia 16, Brazil 16 or an account linked to a parent, Turkey 15, Greece 15. Planned: UK 16 in May 2027, Norway in July 2027, France 15 in a new bill. Another path: US lawsuits and time limits, Japan proposed safety rules, China gaming hours.",
+            "caption": "A selection of countries on 1 January 2027, not a full list."
+          }
+        ]
+      },
+      {
+        "heading": "Haven't we tried this before?",
+        "paragraphs": [
+          "Yes, in Asia. In 2011, South Korea blocked online games for under-16s from midnight to 6 a.m. One large study found that internet use fell by less than four minutes a day, and the effect soon faded. Sleep did not change. The government moved to end the rule in 2021.",
+          "In 2019, China limited under-18s to 1.5 hours of games on most days. A study of seven billion hours of play found no real fall in heavy gaming overall. But it could not tell children from adults, so it cannot show what happened to teens.",
+          "Some age limits do work. When US states raised the drinking age to 21, car crashes among underage youth fell by about 16 percent, the middle result across studies. Why the difference? One likely reason: a shop can look at your face and refuse to sell. A phone is open all night, and a birthday is easy to fake."
+        ],
+        "figures": [
+          {
+            "src": "assets/2027-01-03/korea-curfew.svg",
+            "alt": "Bar chart of the change in daily internet use for South Korean under-16s compared with older teens: minus 3.6 minutes in 2012, minus 3.2 in 2013, minus 1.1 in 2014 and plus 2.2 in 2015. The last two are too small to tell from zero.",
+            "caption": "Four minutes at best, then nothing clear."
+          }
+        ]
+      },
+      {
+        "heading": "America's other road",
+        "paragraphs": [
+          "The US has no national ban. Instead, states sued. In August, Meta agreed to pay up to about $18 billion and to limit teens to two hours a day, with a block at night. On 30 December, Snapchat agreed to a 90-minute daily limit. A court must still approve that deal.",
+          "One road removes the child from the app. The other changes the app."
+        ],
+        "figures": [
+          {
+            "src": "assets/2027-01-03/two-paths.svg",
+            "alt": "Two columns. Ban the account: Australia, Greece and Malaysia, no account under 15 or 16, weak spot is faking your age. Change the app: US deals with Meta and Snapchat, daily limits and night blocks under 18, weak spot is that it also needs your age.",
+            "caption": "Different roads, same hard question: how old are you?"
+          }
+        ]
+      },
+      {
+        "heading": "Close to home: Asian families in America",
+        "paragraphs": [
+          "Many Asian families live in several countries and meet in one group chat.",
+          "Direct: a teenager in the US could meet time limits on Instagram and Snapchat. A cousin in Malaysia under 16 can no longer open an account on Instagram, TikTok, Facebook or YouTube. Checks on existing accounts run until 31 March. Even adults there may be asked to prove their age. Officials say to do it only inside the real app, never through a link someone sends.",
+          "Travel: just before the ban began, Meta said an Australian teen on a short holiday abroad would stay blocked. A teen visiting Australia briefly probably would not be.",
+          "A guess: family chats should be safe. The Greek and UK rules leave out messaging apps such as WhatsApp. We did not find a clear answer for LINE, KakaoTalk or WeChat. We also looked for a link to grocery bills or travel costs and found none."
+        ]
+      },
+      {
+        "heading": "What do people really disagree about?",
+        "paragraphs": [
+          "First, the harm. Psychologist Jonathan Haidt and his colleagues say many kinds of evidence show that social media hurts teens. Psychologist Candice Odgers says the links are small and mixed, and that unhappy teens may simply use it more.",
+          "Second, the fix. Supporters say a law sends a message and helps parents say no. About eight in ten Australian adults back limits. UNICEF warns that bans may backfire, because some children will move to less safe places, and isolated children may lose a lifeline."
+        ]
+      },
+      {
+        "heading": "Think about this",
+        "paragraphs": [
+          "The real test may come later. Many of today's teens already had accounts. Many younger children may not have started yet. If they never start, the loop may never form. Even hopeful observers doubt it. So do we judge this law by today's teens, or by the children who come next?"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Conversation via InDaily, 8 December 2026",
+        "url": "https://www.indailysa.com.au/news/in-depth/2026/12/08/one-year-into-australias-social-media-ban-most-teens-are-still-scrolling"
+      },
+      {
+        "title": "MediaNama, Australia's six-month evaluation, December 2026",
+        "url": "https://world.medianama.com/australias-esafety-finds-fewer-children-held-social-media-accounts-but-usage-remained-steady/"
+      },
+      {
+        "title": "GSM Global, account and use figures, 10 December 2026",
+        "url": "https://gsmglobalnews.com/article/d20261210-ausocial6mo1.html"
+      },
+      {
+        "title": "University of Chicago, Why Bans Fail (summary)",
+        "url": "https://bfi.uchicago.edu/insights/why-bans-fail-tipping-points-and-australias-social-media-ban/"
+      },
+      {
+        "title": "University of Chicago, Why Bans Fail (full paper, April 2026)",
+        "url": "https://home.uchicago.edu/bursztyn/WhyBansFail.pdf"
+      },
+      {
+        "title": "Reuters via The Irish News, the ban turns one, 9 December 2026",
+        "url": "https://www.irishnews.com/news/world/australias-social-media-ban-turns-one-but-most-teens-are-still-online-IIJPBMKR4JDDJDAE2J5IIQGBWY/"
+      },
+      {
+        "title": "Region Canberra, Australian Institute of Criminology parent survey",
+        "url": "https://region.com.au/under-16s-social-media-ban-is-protecting-kids-says-new-criminology-study/1022147/"
+      },
+      {
+        "title": "The National Herald, Greece's ban begins, 1 January 2027",
+        "url": "https://www.thenationalherald.com/greeces-ban-on-social-media-for-children-under-15-kicks-in/"
+      },
+      {
+        "title": "The Star, Malaysia's age checks, 1 January 2027",
+        "url": "https://www.thestar.com.my/news/nation/2027/01/01/mlav-rollout-set-to-bar-children-under-16-from-social-media-accounts-says-mcmc"
+      },
+      {
+        "title": "Antara, Indonesia removes five million accounts, August 2026",
+        "url": "https://en.antaranews.com/news/425561/ri-removes-five-million-under-age-accounts-under-digital-child-policy"
+      },
+      {
+        "title": "HiWave, Brazil's online child safety law",
+        "url": "https://hiwavemakers.com/blog/brazils-eca-digital-is-in-force-age-checks-and-parent-accounts/"
+      },
+      {
+        "title": "Euronews via KhanList, Europe's plans for 2027",
+        "url": "https://khanlist.com/story/social-media-bans-for-children-which-european-countries-are-5d843945"
+      },
+      {
+        "title": "Arab Times, UK rules from 26 May 2027",
+        "url": "https://www.arabtimesonline.com/news/no-social-media-for-uk-children-under-16-from-may-26-2027-whatsapp-exempt/"
+      },
+      {
+        "title": "Bernama-Kyodo via The Star, Japan's panel, 7 December 2026",
+        "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/07/japan-to-forgo-age-limits-on-social-media-but-require-safeguards"
+      },
+      {
+        "title": "Journal of Adolescent Health, South Korea's shutdown policy (abstract)",
+        "url": "https://doi.org/10.1016/j.jadohealth.2017.11.291"
+      },
+      {
+        "title": "The Register, South Korea to end its gaming curfew, 2021",
+        "url": "https://www.theregister.com/2021/08/26/video_game_curfew_in_south/"
+      },
+      {
+        "title": "Nature Human Behaviour, China's playtime limits, 2023",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10593605"
+      },
+      {
+        "title": "Drinking age 21 fact sheet (New Mexico, 2008), citing a 2001 research review",
+        "url": "https://nmtsc.unm.edu/wp-content/uploads/FF21.pdf"
+      },
+      {
+        "title": "CNBC, Meta settlement, August 2026",
+        "url": "https://www.cnbc.com/2026/08/26/meta-social-media-trial-settlement.html"
+      },
+      {
+        "title": "ABC News Australia, Snapchat and Meta settlements, 31 December 2026",
+        "url": "https://abc.net.au/news/2026-12-31/snapchat-settlement-us-states-teen-child-addiction/107546614"
+      },
+      {
+        "title": "The Manila Times, Snapchat's 90-minute limit, 31 December 2026",
+        "url": "https://manilatimes.net/2026/12/31/world/snapchat-reaches-settlement-with-us-states-over-youth-addiction-lawsuit/2499304"
+      },
+      {
+        "title": "SBS News, the ban and travelers",
+        "url": "https://www.sbs.com.au/news/article/teen-social-media-ban-visa-holders/9lvj3s138"
+      },
+      {
+        "title": "NYU Stern, the case that social media harms teens (Haidt and colleagues)",
+        "url": "https://www.stern.nyu.edu/experience-stern/about/departments-centers-initiatives/academic-departments/business-society-program/tech-and-society-lab/research-areas/many-lines-evidence-social-media-not-safe-teens.md"
+      },
+      {
+        "title": "Columbia Journalism Review, the debate between Haidt and Odgers",
+        "url": "https://www.cjr.org/the_media_today/social_media_harm_teens_jonathan_haidt.php"
+      },
+      {
+        "title": "Pew Research Center, Australian views, October 2026",
+        "url": "https://www.pewresearch.org/short-reads/2026/10/01/what-do-australians-think-about-social-media-restrictions-for-kids/"
+      }
+    ]
+  },
+  "issue": 3
+}
